@@ -1,0 +1,12 @@
+{
+  "name": "kafeakil",
+  "version": "0.1.0",
+  "description": "KafeAkıl - QR menü, sipariş, stok, sadakat, rapor (zero-dependency Node.js)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node lib/seed.js",
+    "reset": "rm -f data/db.json"
+  },
+  "engines": { "node": ">=18" }
+}
